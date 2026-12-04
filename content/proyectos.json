@@ -3,7 +3,6 @@
   "proyectos": [
     {
       "slug": "naturgy",
-      "entregables": ["Diseño del espacio", "Renders 3D"],
       "titulo": "Naturgy",
       "tipo": "Evento corporativo",
       "lugar": "Valencia",
@@ -12,7 +11,7 @@
       "areas": [
         "Espacios y eventos"
       ],
-      "descripcion": "Diseño del evento corporativo celebrado en Valencia para reconocer a entidades e iniciativas de energía e impacto social por su contribución a la zona tras la DANA.",
+      "descripcion": "Evento corporativo celebrado en Valencia para reconocer a entidades e iniciativas de energía e impacto social por su contribución a la zona tras la DANA.",
       "portada": "naturgy-portada.webp",
       "imagenes": [
         "naturgy-5.webp",
@@ -24,7 +23,6 @@
     },
     {
       "slug": "sunglass-hut",
-      "entregables": ["Diseño del espacio", "Renders 3D"],
       "titulo": "Sunglass Hut Summer Event",
       "tipo": "Evento de marca",
       "lugar": "Barcelona",
@@ -44,7 +42,6 @@
     },
     {
       "slug": "the-ordinary",
-      "entregables": ["Diseño del espacio", "Renders 3D"],
       "titulo": "The Ordinary",
       "tipo": "Activación de marca",
       "lugar": "",
@@ -53,7 +50,7 @@
       "areas": [
         "Espacios y eventos"
       ],
-      "descripcion": "Una de las primeras grandes activaciones de la marca en España. Llevamos su estética de laboratorio al espacio: clínico, mínimo y completamente blanco, del diseño general al último detalle.",
+      "descripcion": "Una de las primeras grandes activaciones de la marca en España. Su estética de laboratorio, llevada al espacio: clínico, mínimo y completamente blanco, del diseño general al último detalle.",
       "portada": "the-ordinary-portada-c.webp",
       "imagenes": [
         "the-ordinary-1c.webp",
@@ -362,6 +359,59 @@
       "descripcion": "Identidad, redes sociales, merchandising y web con tienda online para un estudio boutique de pilates."
     },
     {
+      "slug": "juicy-glow",
+      "titulo": "Juicy Glow",
+      "tipo": "Identidad visual",
+      "lugar": "",
+      "anio": "2026",
+      "via": "",
+      "concepto": true,
+      "areas": [
+        "Marca y diseño gráfico"
+      ],
+      "descripcion": "Identidad para una marca de batidos congelados: bolsitas de fruta y verdura listas para batir en casa y batidos para llevar. Parte del cerco que deja un vaso de smoothie sobre la mesa: un logotipo circular de letras infladas, como gotas de zumo, que funciona igual en una bolsita, una camiseta o el lateral de un triciclo.",
+      "entregables": [
+        "Identidad visual",
+        "Naming de sabores",
+        "Mascota",
+        "Packaging",
+        "Merchandising",
+        "Rotulación de vehículo"
+      ],
+      "portada": "juicy-glow/01-portada.webp",
+      "imagenes": [
+        {
+          "src": "juicy-glow/entrada.html?v=2",
+          "pie": "Entrada del logotipo: las letras caen como gotas de zumo, un anillo dibuja el cerco del vaso y los tres sabores suben como zumo llenando un vaso.",
+          "aspecto": "16 / 10"
+        },
+        {
+          "src": "juicy-glow/02-merchandising.webp",
+          "pie": "Packaging y merchandising: bolsitas de los tres sabores, camiseta, tote bag, pegatinas y tarjeta de fidelidad."
+        },
+        {
+          "src": "juicy-glow/03-sabores.webp",
+          "pie": "Tres sabores, tres colores. El color identifica el sabor antes de leer el nombre: Green Glow, Red Beat y Sunny Kiwi."
+        },
+        {
+          "src": "juicy-glow/04-vasos.webp",
+          "pie": "Vasos para llevar, uno por sabor."
+        },
+        {
+          "src": "juicy-glow/05-triciclo.webp",
+          "pie": "Triciclo eléctrico de reparto rotulado con la marca y la mascota."
+        },
+        {
+          "src": "juicy-glow/06-shiny.webp",
+          "pie": "Shiny, la mascota: un sol con gafas y zapatillas que pone la cara amable de la marca en redes, pegatinas y vehículos."
+        },
+        {
+          "src": "juicy-glow/01-portada.webp",
+          "pie": "El logotipo: letras infladas como gotas de zumo, cerradas en un círculo."
+        }
+      ]
+    },
+    {
       "slug": "hesperia",
       "titulo": "Hesperia",
       "tipo": "Diseño web, SEO y GEO",
@@ -398,6 +448,42 @@
           "ancha": true
         }
       ]
+    },
+    {
+      "slug": "wren-home-cleaning",
+      "titulo": "Wren Home Cleaning",
+      "tipo": "Diseño web, SEO y GEO",
+      "lugar": "Ocala, Florida",
+      "anio": "2026",
+      "via": "",
+      "areas": [
+        "Web"
+      ],
+      "descripcion": "Web en inglés y español para una empresa de limpieza de casas llevada por mujeres en Ocala (Florida), preparada para posicionar en buscadores y en las respuestas de los asistentes de IA.",
+      "entregables": [
+        "Logotipo",
+        "Diseño web",
+        "Desarrollo",
+        "Animación del inicio",
+        "Web en inglés y español",
+        "SEO",
+        "GEO (posicionamiento en asistentes de IA)"
+      ],
+      "portada": "wren-portada.webp",
+      "imagenes": [
+        {
+          "src": "wren-web/index.html",
+          "web": true,
+          "url": "Wren Home Cleaning",
+          "pie": "La web, navegable: en inglés y en español, con la lista de cada limpieza y el presupuesto."
+        },
+        {
+          "src": "wren-1.webp",
+          "pie": "Qué incluye cada limpieza, habitación por habitación.",
+          "ancha": true
+        }
+      ],
+      "oculto": true
     },
     {
       "slug": "chat-clinicas",
@@ -466,6 +552,109 @@
           "ancha": true
         }
       ]
+    },
+    {
+      "slug": "reservas-pilates",
+      "titulo": "Reservas por WhatsApp",
+      "tipo": "Agente de IA",
+      "lugar": "",
+      "anio": "",
+      "via": "",
+      "cliente": "Demostración",
+      "concepto": true,
+      "areas": [
+        "Agentes y chats con IA"
+      ],
+      "descripcion": "Un asistente en WhatsApp que reserva clases sobre el horario real del estudio y pasa a una persona lo que no le toca.",
+      "entregables": [
+        "Reserva por WhatsApp",
+        "Lista de espera automática",
+        "Paso al equipo con todo el contexto",
+        "Aviso de IA en el chat"
+      ],
+      "portada": "reservas-pilates/portada.webp",
+      "imagenes": [
+        {
+          "src": "reservas-pilates/video-1.html?v=1",
+          "pie": "Reserva y lista de espera.",
+          "aspecto": "16 / 10"
+        },
+        {
+          "src": "reservas-pilates/video-2.html?v=1",
+          "pie": "Lesión: pasa a una persona.",
+          "aspecto": "16 / 10"
+        }
+      ],
+      "oculto": true
+    },
+    {
+      "slug": "marketing-punto-rojo",
+      "titulo": "Departamento de marketing",
+      "tipo": "Agentes de IA",
+      "lugar": "",
+      "anio": "",
+      "via": "",
+      "cliente": "Demostración",
+      "concepto": true,
+      "areas": [
+        "Agentes y chats con IA"
+      ],
+      "descripcion": "Agentes que preparan el contenido y el informe de cada semana; las reglas de la marca se comprueban solas y una persona aprueba.",
+      "entregables": [
+        "Redacción y revisión de piezas",
+        "Control automático de reglas de marca",
+        "Aprobación antes de programar",
+        "Informe semanal con propuestas"
+      ],
+      "portada": "marketing-punto-rojo/portada.webp",
+      "imagenes": [
+        {
+          "src": "marketing-punto-rojo/video-1.html?v=1",
+          "pie": "La semana de contenido.",
+          "aspecto": "16 / 10"
+        },
+        {
+          "src": "marketing-punto-rojo/video-2.html?v=1",
+          "pie": "El informe del lunes.",
+          "aspecto": "16 / 10"
+        }
+      ],
+      "oculto": true
+    },
+    {
+      "slug": "administracion-punto-rojo",
+      "titulo": "Administración y pagos",
+      "tipo": "Agente de IA",
+      "lugar": "",
+      "anio": "",
+      "via": "",
+      "cliente": "Demostración",
+      "concepto": true,
+      "areas": [
+        "Agentes y chats con IA"
+      ],
+      "descripcion": "Un agente que lee las facturas de proveedores, deja borradores en contabilidad y prepara pagos que solo salen cuando una persona los aprueba.",
+      "entregables": [
+        "Lectura de facturas",
+        "Borradores en contabilidad",
+        "Aviso de facturas duplicadas",
+        "Pagos con aprobación",
+        "Registro de cada paso"
+      ],
+      "portada": "administracion-punto-rojo/portada.webp",
+      "imagenes": [
+        {
+          "src": "administracion-punto-rojo/video-1.html?v=1",
+          "pie": "Facturas de proveedores.",
+          "aspecto": "16 / 10"
+        },
+        {
+          "src": "administracion-punto-rojo/video-2.html?v=1",
+          "pie": "Pagos con aprobación.",
+          "aspecto": "16 / 10"
+        }
+      ],
+      "oculto": true
     }
   ]
 }

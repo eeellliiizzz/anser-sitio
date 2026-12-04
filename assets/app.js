@@ -30,7 +30,7 @@ const EN = document.documentElement.lang === 'en';
 const T = EN ? {
   menu: 'Menu', cerrar: 'Close', todos: 'All', tipo: 'Type', cliente: 'Client', lugar: 'Location', anio: 'Year', via: 'Via',
   viaPref: 'via ', hecho: 'What we did', pendImg: '[PENDING] Images', pendProy: '[PENDING] Project images',
-  webNav: 'Live website', piezaAlt: 'piece', casoCompleto: 'See the full project', nda: 'Confidential case', clienteMeta: (c) => `${c} client`,
+  webNav: 'Live website', compartir: 'Share', copiado: 'Link copied', piezaAlt: 'piece', casoCompleto: 'See the full project', nda: 'Confidential case', clienteMeta: (c) => `${c} client`,
   errServ: 'Services could not be loaded.', errProy: 'Projects could not be loaded.',
   preguntas: [
     'Who designs the brand and the stand too?',
@@ -43,7 +43,7 @@ const T = EN ? {
 } : {
   menu: 'Menú', cerrar: 'Cerrar', todos: 'Todos', tipo: 'Tipo', cliente: 'Cliente', lugar: 'Lugar', anio: 'Año', via: 'Vía',
   viaPref: 'vía ', hecho: 'Qué hicimos', pendImg: '[PENDIENTE] Imágenes', pendProy: '[PENDIENTE] Imágenes del proyecto',
-  webNav: 'Web navegable', piezaAlt: 'pieza', casoCompleto: 'Ver el proyecto completo', nda: 'Caso confidencial', clienteMeta: (c) => `Cliente ${c.toLowerCase()}`,
+  webNav: 'Web navegable', compartir: 'Compartir', copiado: 'Enlace copiado', piezaAlt: 'pieza', casoCompleto: 'Ver el proyecto completo', nda: 'Caso confidencial', clienteMeta: (c) => `Cliente ${c.toLowerCase()}`,
   errServ: 'No se han podido cargar los servicios.',
   errProy: 'No se han podido cargar los proyectos. Abre la web desde un servidor (no con doble clic sobre el archivo).',
   preguntas: CONFIG.preguntas,
@@ -331,6 +331,27 @@ async function abreFicha(i) {
   $('#ficha-cuerpo').classList.toggle('ficha__cuerpo--nda', Boolean(p.nda));
   if (!ficha.open) ficha.showModal();
   ficha.scrollTop = 0;
+  // La dirección apunta al proyecto abierto: copiarla de la barra también lo comparte
+  // Ruta completa: /en/ lleva <base href="../"> y un «#p=…» suelto se resolvería contra la home española
+  history.replaceState(null, '', `${location.pathname}${location.search}#p=${p.slug}`);
+}
+
+// Enlace corto del proyecto (/p/<slug>/, lo genera herramientas/genera.py): da la vista previa
+// con su foto en WhatsApp y redirige a #p=<slug>. En móvil abre el menú de compartir; si no, copia.
+async function comparteFicha(boton) {
+  const p = estado.visibles[estado.actual];
+  const url = `${location.origin}${EN ? '/en' : ''}/p/${p.slug}/`;
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+    try {
+      await navigator.share({ title: `${p.titulo} | ${CONFIG.nombre}`, url });
+    } catch (err) {
+      if (err.name !== 'AbortError') console.error(err);
+    }
+    return;
+  }
+  await navigator.clipboard.writeText(url);
+  boton.textContent = T.copiado;
+  setTimeout(() => { boton.textContent = T.compartir; }, 2000);
 }
 
 function iniciaFicha() {
@@ -340,7 +361,9 @@ function iniciaFicha() {
     if (accion === 'ant') abreFicha(estado.actual - 1);
     else if (accion === 'sig') abreFicha(estado.actual + 1);
     else if (accion === 'cerrar') ficha.close();
+    else if (accion === 'compartir') comparteFicha(e.target.closest('[data-ficha]'));
   });
+  ficha.addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
   ficha.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') abreFicha(estado.actual - 1);
     if (e.key === 'ArrowRight') abreFicha(estado.actual + 1);
